@@ -1,6 +1,7 @@
 # Django Girls website
 
 [![Tests](https://github.com/DjangoGirls/djangogirls/actions/workflows/django.yml/badge.svg?branch=main)](https://github.com/DjangoGirls/djangogirls/actions/workflows/django.yml) [![codecov](https://codecov.io/gh/DjangoGirls/djangogirls/branch/main/graph/badge.svg)](https://codecov.io/gh/DjangoGirls/djangogirls)
+[![FOSSA Status](https://app.fossa.com/api/projects/git%2Bgithub.com%2FMira-morphosis%2Fdjangogirls_SSE.svg?type=shield)](https://app.fossa.com/projects/git%2Bgithub.com%2FMira-morphosis%2Fdjangogirls_SSE?ref=badge_shield)
 
 
 This repository contains the Django application which powers [DjangoGirls.org](https://djangogirls.org/).
@@ -322,3 +323,7 @@ Languages available for translation are;
 
 See [issue 571- Website internationalization/translations ](https://github.com/DjangoGirls/djangogirls/issues/571) for further details. 
 Alternatively submit the pull request to the `translations` branch.
+
+
+## License
+[![FOSSA Status](https://app.fossa.com/api/projects/git%2Bgithub.com%2FMira-morphosis%2Fdjangogirls_SSE.svg?type=large)](https://app.fossa.com/projects/git%2Bgithub.com%2FMira-morphosis%2Fdjangogirls_SSE?ref=badge_large)
